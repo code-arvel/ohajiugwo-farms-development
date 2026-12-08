@@ -1,5 +1,16 @@
 # Ohajiugwo Organic Farms Ltd — handoff
 
+## 8 December — public website live on the Cloudflare Pages production address
+
+The owner requested committing and pushing outstanding work, then launching at the address without the Preview prefix. Committed and pushed the Stage 2 verification notes as `7145f27` on `stage-2-secure-content`. Deployed the public website from that revision using the existing free Cloudflare Pages project. Cloudflare lists `1a673790-ca5c-4050-ad92-4156530669c7` as Production on its `main` branch. The live address is [ohajiugwo-farms-development.pages.dev](https://ohajiugwo-farms-development.pages.dev/). The GitHub `main` branch remains at the Stage 1 checkpoint.
+
+The initial production artifact used the checked-in homepage content and the existing public release builder with zero selected posts and zero private media. The two sample articles are still marked for review. The public Farm Journal index is ready for approved articles. The artifact contains the homepage, Journal, privacy page, sitemap, and a branded 404 page. The private admin remains on Preview while Stage 2 testing continues. This first public deployment was a direct static upload, outside the database-backed publishing workflow, so the admin release history does not track it.
+
+Public and editor regression passed 53 tests. Local artifact verification checked links and excluded private material. Production HTTPS returned 200 for the home, Journal, privacy, sitemap, and representative assets, and 404 for admin login, admin session API, the sample article, and a private environment path. The production release marker matched the uploaded artifact. The three public pages advertise their production URLs and allow indexing.
+
+Stage 2 still needs the approved second-account password reset and old-session checks, revocation, automatic expired-session cleanup, and the outstanding concurrency and accessibility checks. Off-site backup/restore and the database-backed publishing and rollback workflow remain pending.
+
+
 ## 27 November — owner approves ONE recipient recovery test; recent-password confirmation blocks first attempt
 
 Owner “Go ahead” explicitly approves the proposed ONE password-reset email for ONLY knoah1971@gmail.com, owner private new password and subsequent old-session denial check. This does not approve primary-account reset, revocation, replacement/resend, extra recipient, bootstrap, reconciliation or production changes.

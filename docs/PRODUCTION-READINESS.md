@@ -1,5 +1,8 @@
 # Production setup and remaining verification
 
+**8 December public launch.** The public site is live on the existing [production Pages address](https://ohajiugwo-farms-development.pages.dev/). Cloudflare deployment `1a673790` used source `7145f27` for a static release of the homepage, Farm Journal index, and privacy page. Production routing, canonical URLs, and the release marker were verified. The private admin remains on Preview and the Journal awaits approved posts. The database-backed publishing workflow and its readiness checks still apply to future managed releases. See [the handoff](../HANDOFF.md) for details.
+
+
 **25 November database updates complete:** owner screenshots confirm migration 014 application success and its entire rollback-only retention verification PASS. **001–014 are owner-applied and hosted SQL verified; do not rerun them.** Retention starts disabled and must remain off without real verified off-site backup/restore. Local results and hosted SQL do not prove provider/HTTP/browser features. Next inspect signed-in Preview photo controls/runtime gate, then verify new media/preview/download workflows. Stage 2 remains incomplete. This supersedes earlier 014-pending notes below.
 
 **25 November checkpoint (supersedes older pending notes):** 001–011 are owner-applied/SQL verified; do not rerun. Four-session manual cleanup is complete with independent saved-state counts 4/4/4/0/0/0. Owner fresh Preview login and refresh work; pre-recovery session survival is unconfirmed. Permanent expired-token worker handling remains unfinished. 012–014 still await owner setup/verification. Follow the current table in [Stage 2 checklist](STAGE-2-CHECKLIST.md).
